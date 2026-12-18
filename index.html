@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071321">
+  <title>NDIAYE DIGITAL LAB — AI Operations</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">N</span><span>NDIAYE <b>DIGITAL LAB</b><small>AI OPERATIONS</small></span></a>
+      <div class="workspace"><span class="pulse"></span> Espace de travail <b>●</b></div>
+      <nav>
+        <a class="active" href="#overview">◫ <span>Vue générale</span></a>
+        <a href="#agents">◉ <span>Équipe IA</span></a>
+        <a href="#missions">▤ <span>Missions</span></a>
+        <a href="#research">⌕ <span>Découvertes de Prince</span></a>
+        <a href="#activity">◷ <span>Activité</span></a>
+      </nav>
+      <div class="side-bottom"><div class="user-avatar">ND</div><div><b>Directeur général</b><small>Accès administrateur</small></div><span class="dots">•••</span></div>
+    </aside>
+    <main>
+      <header class="topbar"><div><small>NDIAYE DIGITAL LAB</small><h1>Centre de commandement</h1></div><div class="top-actions"><span class="status"><i></i> Interface de démonstration</span><div class="user-avatar">ND</div></div></header>
+      <section class="welcome" id="overview"><div><span class="eyebrow">VOTRE ÉQUIPE NUMÉRIQUE</span><h2>Les idées deviennent<br><em>des réalisations.</em></h2><p>PRINCE découvre. MBAYE organise. BAMBA construit.</p><button id="newMission">＋ Nouvelle mission</button></div><div class="orbit"><div class="orbit-core">ND<span>AI LAB</span></div><b class="orb p">P</b><b class="orb m">M</b><b class="orb b">B</b></div></section>
+      <section class="stats"><article><small>AGENTS</small><strong>03</strong><span>Rôles définis</span></article><article><small>MISSIONS</small><strong id="missionCount">03</strong><span>Exemples de démonstration</span></article><article><small>DÉCOUVERTES</small><strong>03</strong><span>Pistes à vérifier</span></article><article><small>VALIDATIONS</small><strong>01</strong><span>En attente de décision</span></article></section>
+      <section class="section" id="agents"><div class="section-head"><div><span class="eyebrow">COLLABORATION</span><h2>Votre équipe IA</h2></div><span class="muted">3 rôles complémentaires</span></div>
+        <div class="agent-grid">
+          <article class="agent-card prince"><div class="agent-top"><div class="agent-icon">P</div><span class="tag">RECHERCHE</span></div><h3>PRINCE</h3><p class="role">Veille & prospection</p><p>Explore le web, repère des services, outils, API et opportunités. Rapporte les sources et compare les options.</p><div class="agent-foot"><span><i></i> Rôle défini</span><button data-agent="PRINCE">Voir le rôle ↗</button></div></article>
+          <article class="agent-card mbaye"><div class="agent-top"><div class="agent-icon">M</div><span class="tag">STRATÉGIE</span></div><h3>MBAYE</h3><p class="role">Analyse & coordination</p><p>Évalue les découvertes, transforme les besoins en plans clairs et répartit les tâches entre les agents.</p><div class="agent-foot"><span><i></i> Rôle défini</span><button data-agent="MBAYE">Voir le rôle ↗</button></div></article>
+          <article class="agent-card bamba"><div class="agent-top"><div class="agent-icon">B</div><span class="tag">PRODUCTION</span></div><h3>BAMBA</h3><p class="role">Développement & qualité</p><p>Construit les sites et applications, teste les livrables et remonte les erreurs avant livraison.</p><div class="agent-foot"><span><i></i> Rôle défini</span><button data-agent="BAMBA">Voir le rôle ↗</button></div></article>
+        </div>
+      </section>
+      <section class="section two-col"><div id="missions"><div class="section-head"><div><span class="eyebrow">PILOTAGE</span><h2>Missions récentes</h2></div><a href="#missions">Tout voir →</a></div><div class="mission-list" id="missionList"><div class="mission"><span class="mission-icon">⌕</span><div><b>Étudier les outils et services utiles</b><small>PRINCE · Recherche à lancer</small></div><span class="pill review">À examiner</span></div><div class="mission"><span class="mission-icon">▤</span><div><b>Définir le circuit de validation</b><small>MBAYE · Coordination</small></div><span class="pill progress">À préparer</span></div><div class="mission"><span class="mission-icon">⌘</span><div><b>Créer le tableau de bord</b><small>BAMBA · Interface livrée</small></div><span class="pill done">Démo UI</span></div></div></div>
+        <div id="research"><div class="section-head"><div><span class="eyebrow">VEILLE</span><h2>Boîte de découvertes</h2></div><span class="count">3 exemples</span></div><div class="research-box"><div class="research-row"><div><b>Outils de création web</b><small>Recherche réelle à effectuer</small></div><span class="pill review">À vérifier</span></div><div class="research-row"><div><b>API d'automatisation</b><small>Comparer tarifs et limites</small></div><span class="pill review">À vérifier</span></div><div class="research-row"><div><b>Solutions de paiement</b><small>Vérifier disponibilité au Sénégal</small></div><span class="pill review">À vérifier</span></div><p class="note">Ces éléments sont des sujets de recherche, pas des découvertes déjà vérifiées sur Internet.</p></div></div></section>
+      <section class="section activity" id="activity"><div class="section-head"><div><span class="eyebrow">TRANSPARENCE</span><h2>Journal d'activité</h2></div></div><p>Le tableau de bord est une interface interactive. Les agents ne sont pas encore connectés à des moteurs IA, à la recherche web ni à n8n. Les missions créées ici restent dans la session du navigateur.</p></section>
+      <footer>NDIAYE DIGITAL LAB <span>•</span> Conçu pour transformer les projets en produits numériques.</footer>
+    </main>
+  </div>
+  <dialog id="missionDialog"><form method="dialog" id="missionForm"><button class="close" value="cancel">×</button><span class="eyebrow">NOUVELLE MISSION</span><h2>Que faut-il accomplir ?</h2><label for="missionTitle">Description de la mission</label><textarea id="missionTitle" required placeholder="Ex. : Rechercher trois outils gratuits pour créer une boutique en ligne…"></textarea><label for="missionOwner">Premier responsable</label><select id="missionOwner"><option>PRINCE</option><option>MBAYE</option><option>BAMBA</option></select><button class="primary" value="default">Ajouter à la file de missions</button><p class="note">La mission sera ajoutée à cette maquette locale. Aucun agent réel ne sera lancé.</p></form></dialog>
+  <dialog id="agentDialog"><form method="dialog"><button class="close">×</button><span class="eyebrow">FICHE AGENT</span><h2 id="agentTitle"></h2><p id="agentDescription"></p><button class="primary">Fermer</button></form></dialog>
+  <script src="app.js"></script>
+</body></html>
