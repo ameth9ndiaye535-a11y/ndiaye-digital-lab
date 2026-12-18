@@ -1,31 +1,32 @@
 # NDIAYE DIGITAL LAB
 
-Tableau de bord web indépendant pour présenter et coordonner trois agents IA : PRINCE, MBAYE et BAMBA.
+Tableau de bord du projet NDIAYE DIGITAL LAB.
 
-## Aperçu
-- `index.html` : interface
-- `style.css` : thème bleu nuit, cyan électrique et argent
-- `app.js` : interactions locales de démonstration
-- `agents/` : rôles et consignes de sécurité des agents
+## Liens
+- Dashboard : https://ameth9ndiaye535-a11y.github.io/ndiaye-digital-lab/
+- PRINCE : https://ndiayep.app.n8n.cloud/projects/VG9J75CC8pwztsCP/agents/4zpQ2Z7EJCTekRyM
+- MBAYE : https://ndiayep.app.n8n.cloud/projects/VG9J75CC8pwztsCP/agents/OgBGTzu42tM4Vg6z
+- BAMBA : https://ndiayep.app.n8n.cloud/projects/VG9J75CC8pwztsCP/agents/tNMeQ2v6lMBzuvLJ
 
-## Publication GitHub Pages
-Site : https://ameth9ndiaye535-a11y.github.io/ndiaye-digital-lab/
+## Agents — état vérifié
+Les trois agents PRINCE, MBAYE et BAMBA sont publiés dans n8n. Chacun possède une intégration API protégée par une authentification d'en-tête configurée avec un identifiant n8n sécurisé. Les agents restent soumis aux quotas de leur modèle gratuit.
 
-## État réel
-Cette version est une interface interactive côté navigateur. Les agents n'y sont pas encore connectés directement : les missions ajoutées depuis le tableau de bord restent dans la session du navigateur. Les chiffres et exemples affichés ne sont pas des statistiques de production.
+1. **PRINCE — Recherche & veille :** recherche des services, outils, API, fournisseurs et opportunités, avec sources et limites vérifiables.
+2. **MBAYE — Direction des opérations :** analyse les demandes, établit les cahiers des charges et coordonne les agents.
+3. **BAMBA — Production & contrôle qualité :** vérifie les cahiers des charges, les livrables et les preuves, prépare les tests et rédige les rapports qualité. BAMBA n'est pas le développeur principal.
 
-Les agents PRINCE, MBAYE et BAMBA sont configurés séparément dans n8n en brouillon. Le tableau de bord statique ne déclenche pas automatiquement leurs exécutions.
+Circuit : **PRINCE → MBAYE → BAMBA → MBAYE → directeur.**
 
-## Organisation des agents
-1. **PRINCE — Recherche & veille :** recherche sur Internet des services, outils, API, fournisseurs et opportunités. Il rapporte les sources exactes, les prix, les limites et les risques.
-2. **MBAYE — Direction des opérations :** analyse les demandes et les résultats de PRINCE, établit les priorités, rédige les cahiers des charges, coordonne BAMBA et présente les décisions au directeur.
-3. **BAMBA — Production & contrôle qualité :** examine les cahiers des charges, vérifie les livrables et les preuves, prépare les plans de test, détecte les anomalies et rédige les rapports qualité ainsi que les fiches de correction. BAMBA n'est pas le développeur principal.
+## Base de données
+Un projet Supabase séparé et vierge a reçu les tables `missions` et `agent_activity`, avec Row Level Security et des règles par utilisateur authentifié. Aucune donnée du projet Supabase NDIAYE AI n'a été modifiée.
 
-## Circuit de travail
-**PRINCE → MBAYE → BAMBA (contrôle qualité) → MBAYE (synthèse) → directeur.**
+## Limite actuelle — transparence
+Le dashboard GitHub Pages est encore statique. Les boutons ouvrent les fiches des agents dans n8n, mais le formulaire de mission ne déclenche pas encore les agents et ses saisies ne sont pas conservées sur le serveur.
 
-## Autorisations et sécurité
-- Le directeur conserve la décision finale.
-- Aucune dépense, souscription, prise de contact externe, publication en production, suppression ou modification de secrets sans accord explicite.
-- Une autorisation de poursuivre le projet ne vaut pas autorisation d'engager des frais ou de publier.
-- Ne jamais placer de clé API, mot de passe ou jeton dans les fichiers du site. Les secrets restent dans les identifiants sécurisés de n8n.
+La connexion de production exige un petit backend sécurisé qui conserve le secret d'authentification n8n côté serveur et vérifie la session de l'utilisateur avant d'appeler l'API des agents. Ne jamais placer un secret n8n dans `index.html`, `app.js` ou tout autre fichier public. Aucun backend n'a été déployé à ce stade, car le secret n8n ne peut pas être récupéré depuis les métadonnées des identifiants et ne doit pas être exposé.
+
+## Budget et sécurité
+- Aucune option payante n'a été activée.
+- Aucune clé ou valeur secrète n'est stockée dans le dépôt GitHub.
+- Aucune suppression de fichier ni de donnée existante.
+- Les actions sensibles restent soumises à l'approbation du directeur.
